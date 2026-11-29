@@ -225,6 +225,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.15; }
 /* Contact */
 .contact { max-width: 680px; }
 .contact p { color: var(--muted); margin-bottom: 26px; }
+.contact-actions { margin-top: 0; opacity: 1; animation: none; }
 
 /* Footer */
 .footer {
