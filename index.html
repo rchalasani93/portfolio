@@ -30,6 +30,7 @@
     "name": "Rajesh Chalasani",
     "jobTitle": "Java Full Stack Developer",
     "url": "https://rchalasani93.github.io/portfolio/",
+    "image": "https://rchalasani93.github.io/portfolio/rajesh.jpg",
     "sameAs": ["https://github.com/rchalasani93"],
     "worksFor": { "@type": "Organization", "name": "CGI" },
     "alumniOf": [
@@ -74,8 +75,8 @@
         </div>
       </div>
 
-      <div class="hero-visual" aria-hidden="true">
-        <svg class="ring" viewBox="0 0 400 400">
+      <div class="hero-visual">
+        <svg class="ring" viewBox="0 0 400 400" aria-hidden="true">
           <defs>
             <path id="ring-path" d="M200,200 m-176,0 a176,176 0 1,1 352,0 a176,176 0 1,1 -352,0"/>
           </defs>
@@ -84,7 +85,10 @@
           </text>
         </svg>
         <div class="portrait">
-          <span class="portrait-fallback">RC</span>
+          <picture>
+            <source srcset="rajesh.webp" type="image/webp">
+            <img src="rajesh.jpg" alt="Portrait of Rajesh Chalasani" width="640" height="640" fetchpriority="high" decoding="async">
+          </picture>
         </div>
       </div>
     </section>
